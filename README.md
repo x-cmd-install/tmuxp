@@ -14,11 +14,11 @@ x install tmuxp
 
 ## Code insight
 
-Total: **28,541** lines of code across **266** files in the top 5 languages.
+Total: **28,603** lines of code across **266** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 22,599 | 616 | 4,414 | 140 |
+| Python | 22,661 | 616 | 4,426 | 140 |
 | Yaml | 2,433 | 24 | 413 | 73 |
 | Css | 1,450 | 61 | 181 | 2 |
 | Json | 706 | 0 | 0 | 23 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.82.0` (2026-11-25)
-- **Last commit**: 2026-11-25
+- **Latest**: `v1.84.0` (2026-11-29)
+- **Last commit**: 2026-11-29
 
 ## Popularity
 
-- **Stars**: 4,603 · **Forks**: 251 · **Open issues**: 397 · **Contributors**: 66
+- **Stars**: 4,603 · **Forks**: 252 · **Open issues**: 397 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 222 · **Merged PRs**: 465 · **Open PRs**: 29 · **Closed issues**: 283 · **Open issues**: 114 · **Commits**: 5167
+- **Releases**: 224 · **Merged PRs**: 467 · **Open PRs**: 28 · **Closed issues**: 283 · **Open issues**: 114 · **Commits**: 5182
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 6 | 11 | 1 | 2 | 1 | 56 |
-| last60d | 2026-09-29 | 8 | 14 | 3 | 3 | 3 | 92 |
-| 90d | 2026-08-30 | 8 | 14 | 4 | 3 | 3 | 107 |
-| last180d | 2026-06-01 | 13 | 27 | 18 | 8 | 8 | 286 |
-| 360d | 2025-12-03 | 30 | 59 | 23 | 9 | 17 | 704 |
-| last720d | 2024-12-08 | 43 | 82 | 24 | 14 | 30 | 1052 |
+| 30d | 2026-10-30 | 8 | 13 | 0 | 2 | 1 | 69 |
+| last60d | 2026-09-30 | 10 | 16 | 2 | 3 | 3 | 97 |
+| 90d | 2026-08-31 | 10 | 16 | 3 | 3 | 3 | 117 |
+| last180d | 2026-06-02 | 15 | 29 | 17 | 8 | 8 | 291 |
+| 360d | 2025-12-04 | 32 | 61 | 22 | 9 | 17 | 692 |
+| last720d | 2024-12-09 | 45 | 84 | 23 | 14 | 30 | 1067 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:08:10Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:42:41Z._
