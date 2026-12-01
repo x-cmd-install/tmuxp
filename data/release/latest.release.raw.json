@@ -41,5 +41,17 @@
   "tarball_url": "https://api.github.com/repos/tmux-python/tmuxp/tarball/v1.84.0",
   "zipball_url": "https://api.github.com/repos/tmux-python/tmuxp/zipball/v1.84.0",
   "body": "tmuxp 1.84.0 updates libtmux to 0.70.0. `tmuxp shell` no longer writes `tmux list-sessions` lines to standard output before running `-c` or opening an interactive Python console, and `tmuxp` prints its `\"tmux not found.\"` message instead of an `OSError` traceback when a `tmux` file on `PATH` is non-executable or malformed.\n\n## Highlights\n\n### Clean standard output in `tmuxp shell`\n\n`tmuxp shell` checks the target server with [`Server.raise_if_dead()`](https://libtmux.git-pull.com/api/libtmux.server/#libtmux.Server.raise_if_dead), which now redirects `list-sessions` output to `DEVNULL` instead of inheriting standard output and error.\n\nGiven `workspace.yaml`:\n\n```yaml\nsession_name: build\nwindows:\n  - window_name: api\n    panes:\n      - shell_command:\n          - echo ready\n```\n\nLoad the workspace detached and evaluate an expression with `tmuxp shell -c`:\n\n```console\n$ tmuxp load -d -L demo ./workspace.yaml && \\\n    tmuxp shell -L demo build -c 'print(window.window_name)'\n```\n\nBefore, `list-sessions` wrote session lines ahead of `-c` output:\n\n```text\nbuild: 1 windows (created Sat Nov 28 19:37:04 2026)\napi\n```\n\nNow, `tmuxp shell -c` prints only the evaluated command's output:\n\n```text\napi\n```\n\n### Clear startup message for unusable `tmux` binaries\n\n`tmuxp`'s startup check catches [`TmuxCommandNotFound`](https://libtmux.git-pull.com/api/libtmux.exc/#libtmux.exc.TmuxCommandNotFound), which now covers non-executable (`EACCES`) and malformed (`ENOEXEC`) `tmux` files on `PATH` as well as missing ones, printing `tmux not found. tmuxp requires you install tmux first.` instead of exiting with a `PermissionError` or `OSError` traceback.\n\n### libtmux 0.70.0\n\ntmuxp now requires libtmux `~=0.70.0` (was `~=0.69.0`); see [libtmux 0.70.0](https://github.com/tmux-python/libtmux/releases/tag/v0.70.0) and the [changelog](https://tmuxp.git-pull.com/history/) for details.\n\n## What's Changed\n* deps(libtmux): Bump ~=0.69.0 -> ~=0.70.0 by @tony in https://github.com/tmux-python/tmuxp/pull/1114\n\n\n**Full Changelog**: https://github.com/tmux-python/tmuxp/compare/v1.83.0...v1.84.0\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/tmux-python/tmuxp/releases/461995043/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 1,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 1
 }
