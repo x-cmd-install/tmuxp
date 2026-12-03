@@ -26,11 +26,11 @@ Total: **28,652** lines of code across **266** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,603 · **Forks**: 252 · **Open issues**: 399 · **Contributors**: 65
+- **Stars**: 4,604 · **Forks**: 252 · **Open issues**: 400 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 468 · **Open PRs**: 30 · **Closed issues**: 284 · **Open issues**: 115 · **Commits**: 5189
+- **Releases**: 224 · **Merged PRs**: 468 · **Open PRs**: 31 · **Closed issues**: 284 · **Open issues**: 116 · **Commits**: 5189
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 8 | 14 | 4 | 3 | 2 | 75 |
-| last60d | 2026-10-02 | 10 | 17 | 6 | 4 | 4 | 103 |
-| 90d | 2026-09-02 | 10 | 17 | 7 | 4 | 4 | 123 |
-| last180d | 2026-06-04 | 15 | 30 | 21 | 9 | 9 | 297 |
-| 360d | 2025-12-06 | 32 | 59 | 26 | 10 | 18 | 698 |
-| last720d | 2024-12-11 | 45 | 85 | 27 | 15 | 31 | 1074 |
+| 30d | 2026-11-03 | 8 | 14 | 5 | 3 | 3 | 75 |
+| last60d | 2026-10-04 | 10 | 16 | 7 | 4 | 5 | 103 |
+| 90d | 2026-09-04 | 10 | 17 | 8 | 4 | 5 | 123 |
+| last180d | 2026-06-06 | 15 | 30 | 18 | 9 | 10 | 297 |
+| 360d | 2025-12-08 | 29 | 57 | 27 | 10 | 19 | 698 |
+| last720d | 2024-12-13 | 45 | 85 | 28 | 15 | 32 | 1074 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:14:21Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:17:45Z._
