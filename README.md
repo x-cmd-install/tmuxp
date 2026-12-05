@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.84.0` (2026-11-29)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-05
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 468 · **Open PRs**: 32 · **Closed issues**: 284 · **Open issues**: 116 · **Commits**: 5189
+- **Releases**: 224 · **Merged PRs**: 468 · **Open PRs**: 33 · **Closed issues**: 284 · **Open issues**: 116 · **Commits**: 5194
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 8 | 14 | 6 | 3 | 3 | 75 |
-| last60d | 2026-10-05 | 10 | 16 | 8 | 4 | 5 | 103 |
-| 90d | 2026-09-05 | 10 | 17 | 9 | 4 | 5 | 123 |
-| last180d | 2026-06-07 | 15 | 30 | 19 | 9 | 9 | 297 |
-| 360d | 2025-12-09 | 28 | 57 | 28 | 10 | 19 | 698 |
-| last720d | 2024-12-14 | 45 | 85 | 29 | 15 | 32 | 1074 |
+| 30d | 2026-11-05 | 8 | 14 | 7 | 3 | 3 | 80 |
+| last60d | 2026-10-06 | 10 | 16 | 9 | 4 | 5 | 108 |
+| 90d | 2026-09-06 | 10 | 17 | 10 | 4 | 5 | 128 |
+| last180d | 2026-06-08 | 15 | 30 | 20 | 9 | 8 | 302 |
+| 360d | 2025-12-10 | 28 | 57 | 29 | 10 | 19 | 703 |
+| last720d | 2024-12-15 | 45 | 85 | 30 | 15 | 32 | 1078 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:18:10Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:15:03Z._
