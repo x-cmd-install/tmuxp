@@ -1,11 +1,89 @@
+- repo: pkgsrc_current
+  srcname: misc/py-tmuxp
+  binname: py314-tmuxp
+  visiblename: misc/py-tmuxp
+  version: 1.82.0
+  origversion: null
+  status: outdated
+  summary: Session manager for tmux
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - misc
+- repo: pkgsrc_current
+  srcname: misc/tmuxp
+  binname: tmuxp
+  visiblename: misc/tmuxp
+  version: 1.82.0
+  origversion: null
+  status: outdated
+  summary: Session manager for tmux (meta package)
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: tmuxp
+  binnames:
+    - python3-tmuxp
+    - tmuxp
+  visiblename: tmuxp
+  version: 1.7.0
+  origversion: 1.7.0-1
+  status: outdated
+  maintainers:
+    - seb@debian.org
+  categories:
+    - utils
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tmuxp
+  binnames:
+    - python3-tmuxp
+    - tmuxp
+  visiblename: tmuxp
+  version: 1.55.0
+  origversion: 1.55.0-1
+  status: outdated
+  maintainers:
+    - seb@debian.org
+  categories:
+    - utils
+- repo: kali_rolling
+  subrepo: main
+  srcname: tmuxp
+  binnames:
+    - tmuxp
+    - python3-tmuxp
+  visiblename: tmuxp
+  version: 1.74.0
+  origversion: 1.74.0-2
+  status: outdated
+  maintainers:
+    - seb@debian.org
+  categories:
+    - misc
+- repo: pkgsrc_2026_2
+  srcname: misc/tmuxp
+  binname: tmuxp
+  visiblename: misc/tmuxp
+  version: 1.67.0
+  origversion: null
+  status: outdated
+  summary: Session manager for tmux (meta package)
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - misc
 - repo: arch
   subrepo: extra
   srcname: tmuxp
   binname: tmuxp
   visiblename: tmuxp
-  version: 1.76.0
-  origversion: 1.76.0-1
-  status: outdated
+  version: 1.84.0
+  origversion: 1.84.0-1
+  status: newest
   summary: Tmux session manager built on libtmux
   licenses:
     - MIT
@@ -131,20 +209,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: python-tmuxp
-  binnames:
-    - python3-tmuxp
-  visiblename: python-tmuxp
-  version: 1.27.0
-  origversion: 1.27.0-3.fc39
-  status: outdated
-  summary: Tmux session manager
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: release
   srcname: python-tmuxp
@@ -247,7 +311,7 @@
   srcname: sysutils/py-tmuxp
   binname: py312-tmuxp
   visiblename: sysutils/py-tmuxp
-  version: 1.76.0
+  version: 1.81.0
   origversion: null
   status: outdated
   summary: Session manager for tmux
@@ -281,6 +345,18 @@
     - MIT
   categories:
     - app-misc
+- repo: pkgsrc_2026_3
+  srcname: misc/tmuxp
+  binname: tmuxp
+  visiblename: misc/tmuxp
+  version: 1.74.0
+  origversion: null
+  status: outdated
+  summary: Session manager for tmux (meta package)
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - misc
 - repo: gentoo
   srcname: app-misc/tmuxp
   visiblename: app-misc/tmuxp
@@ -390,7 +466,7 @@
   visiblename: app-misc/tmuxp
   version: 1.81.0
   origversion: null
-  status: newest
+  status: outdated
   summary: tmux session manager. built on libtmux
   maintainers:
     - chutzpah@gentoo.org
@@ -414,24 +490,10 @@
 - repo: homebrew
   srcname: tmuxp
   visiblename: tmuxp
-  version: 1.81.0
+  version: 1.84.0
   origversion: null
   status: newest
   summary: Tmux session manager. Built on libtmux
-- repo: kali_rolling
-  subrepo: main
-  srcname: tmuxp
-  binnames:
-    - tmuxp
-    - python3-tmuxp
-  visiblename: tmuxp
-  version: 1.74.0
-  origversion: 1.74.0-1
-  status: outdated
-  maintainers:
-    - seb@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: app-misc/tmuxp
   visiblename: app-misc/tmuxp
@@ -523,17 +585,6 @@
     - MIT
   categories:
     - app-misc
-- repo: nix_stable_25_11
-  srcname: tmuxp
-  visiblename: tmuxp
-  version: 1.56.0
-  origversion: null
-  status: outdated
-  summary: tmux session manager
-  maintainers:
-    - otavio.salvador@ossystems.com.br
-  licenses:
-    - MIT
 - repo: liguros_develop
   srcname: app-misc/tmuxp
   visiblename: app-misc/tmuxp
@@ -630,7 +681,7 @@
   visiblename: app-misc/tmuxp
   version: 1.81.0
   origversion: null
-  status: newest
+  status: outdated
   summary: tmux session manager. built on libtmux
   maintainers:
     - chutzpah@gentoo.org
@@ -695,8 +746,8 @@
     - python
 - repo: macports
   srcname: python/py-tmuxp
-  binname: py311-tmuxp
-  visiblename: py311-tmuxp
+  binname: py312-tmuxp
+  visiblename: py312-tmuxp
   version: 1.74.0
   origversion: null
   status: outdated
@@ -727,8 +778,8 @@
     - python
 - repo: macports
   srcname: python/py-tmuxp
-  binname: py312-tmuxp
-  visiblename: py312-tmuxp
+  binname: py311-tmuxp
+  visiblename: py311-tmuxp
   version: 1.74.0
   origversion: null
   status: outdated
@@ -741,6 +792,18 @@
     - MIT
   categories:
     - python
+- repo: pkgsrc_2026_3
+  srcname: misc/py-tmuxp
+  binname: py313-tmuxp
+  visiblename: misc/py-tmuxp
+  version: 1.74.0
+  origversion: null
+  status: outdated
+  summary: Session manager for tmux
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - misc
 - repo: macports
   srcname: python/py-tmuxp
   binname: py313-tmuxp
@@ -800,9 +863,9 @@
   srcname: tmuxp
   binname: tmuxp
   visiblename: tmuxp
-  version: 1.76.0
-  origversion: 1.76.0-1
-  status: outdated
+  version: 1.84.0
+  origversion: 1.84.0-1
+  status: newest
   summary: Tmux session manager built on libtmux
   licenses:
     - MIT
@@ -839,6 +902,17 @@
     - otavio.salvador@ossystems.com.br
   licenses:
     - MIT
+- repo: nix_stable_25_11
+  srcname: tmuxp
+  visiblename: tmuxp
+  version: 1.56.0
+  origversion: null
+  status: outdated
+  summary: tmux session manager
+  maintainers:
+    - otavio.salvador@ossystems.com.br
+  licenses:
+    - MIT
 - repo: nix_stable_26_05
   srcname: tmuxp
   visiblename: tmuxp
@@ -850,7 +924,7 @@
     - otavio.salvador@ossystems.com.br
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: tmuxp
   visiblename: tmuxp
   version: 1.76.0
@@ -861,15 +935,15 @@
     - otavio.salvador@ossystems.com.br
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: tmuxp
-  binname: tmuxp
   visiblename: tmuxp
-  version: 1.76.0
-  origversion: 1.76.0-1
-  status: outdated
-  summary: Tmux session manager built on libtmux
+  version: 1.84.0
+  origversion: null
+  status: newest
+  summary: tmux session manager
+  maintainers:
+    - otavio.salvador@ossystems.com.br
   licenses:
     - MIT
 - repo: pardus_21
@@ -887,7 +961,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: tmuxp
   binnames:
     - tmuxp
@@ -901,7 +975,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: tmuxp
   binnames:
     - tmuxp
@@ -926,114 +1000,11 @@
     - pkgsrc-users@netbsd.org
   categories:
     - misc
-- repo: pkgsrc_2026_2
-  srcname: misc/tmuxp
-  binname: tmuxp
-  visiblename: misc/tmuxp
-  version: 1.67.0
-  origversion: null
-  status: outdated
-  summary: Session manager for tmux (meta package)
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - misc
-- repo: pkgsrc_2026_3
-  srcname: misc/py-tmuxp
-  binname: py313-tmuxp
-  visiblename: misc/py-tmuxp
-  version: 1.74.0
-  origversion: null
-  status: outdated
-  summary: Session manager for tmux
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - misc
-- repo: pkgsrc_2026_3
-  srcname: misc/tmuxp
-  binname: tmuxp
-  visiblename: misc/tmuxp
-  version: 1.74.0
-  origversion: null
-  status: outdated
-  summary: Session manager for tmux (meta package)
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - misc
-- repo: pkgsrc_current
-  srcname: misc/py-tmuxp
-  binname: py314-tmuxp
-  visiblename: misc/py-tmuxp
-  version: 1.74.0
-  origversion: null
-  status: outdated
-  summary: Session manager for tmux
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - misc
-- repo: pkgsrc_current
-  srcname: misc/tmuxp
-  binname: tmuxp
-  visiblename: misc/tmuxp
-  version: 1.74.0
-  origversion: null
-  status: outdated
-  summary: Session manager for tmux (meta package)
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - misc
-- repo: pureos_amber
-  subrepo: amber/main
-  srcname: tmuxp
-  binnames:
-    - python-tmuxp
-    - python3-tmuxp
-    - tmuxp
-  visiblename: tmuxp
-  version: 1.5.0a
-  origversion: 1.5.0a-1
-  status: outdated
-  maintainers:
-    - seb@debian.org
-  categories:
-    - utils
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: tmuxp
-  binnames:
-    - python3-tmuxp
-    - tmuxp
-  visiblename: tmuxp
-  version: 1.7.0
-  origversion: 1.7.0-1
-  status: outdated
-  maintainers:
-    - seb@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tmuxp
-  binnames:
-    - python3-tmuxp
-    - tmuxp
-  visiblename: tmuxp
-  version: 1.55.0
-  origversion: 1.55.0-1
-  status: outdated
-  maintainers:
-    - seb@debian.org
-  categories:
-    - utils
 - repo: pypi
   srcname: tmuxp
   binname: tmuxp
   visiblename: tmuxp
-  version: 1.81.0
+  version: 1.84.0
   origversion: null
   status: newest
   summary: Session manager for tmux, which allows users to save and load tmux sessions through simple configuration files.
@@ -1225,6 +1196,20 @@
   visiblename: tmuxp
   version: 1.74.0
   origversion: 1.74.0-1
+  status: outdated
+  maintainers:
+    - seb@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04_proposed
+  subrepo: tenacious-proposed/universe
+  srcname: tmuxp
+  binnames:
+    - tmuxp
+    - python3-tmuxp
+  visiblename: tmuxp
+  version: 1.74.0
+  origversion: 1.74.0-2
   status: outdated
   maintainers:
     - seb@debian.org
