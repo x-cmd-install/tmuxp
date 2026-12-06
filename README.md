@@ -14,7 +14,7 @@ x install tmuxp
 
 ## Code insight
 
-Total: **28,652** lines of code across **266** files in the top 5 languages.
+Total: **28,654** lines of code across **266** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -47,22 +47,39 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,605 · **Forks**: 251 · **Open issues**: 400 · **Contributors**: 65
+- **Stars**: 4,606 · **Forks**: 251 · **Open issues**: 400 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 468 · **Open PRs**: 33 · **Closed issues**: 284 · **Open issues**: 116 · **Commits**: 5194
+- **Releases**: 224 · **Merged PRs**: 469 · **Open PRs**: 33 · **Closed issues**: 284 · **Open issues**: 116 · **Commits**: 5204
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 8 | 14 | 7 | 3 | 3 | 80 |
-| last60d | 2026-10-06 | 10 | 16 | 9 | 4 | 5 | 108 |
-| 90d | 2026-09-06 | 10 | 17 | 10 | 4 | 5 | 128 |
-| last180d | 2026-06-08 | 15 | 30 | 20 | 9 | 8 | 302 |
-| 360d | 2025-12-10 | 28 | 57 | 29 | 10 | 19 | 703 |
-| last720d | 2024-12-15 | 45 | 85 | 30 | 15 | 32 | 1078 |
+| 30d | 2026-11-06 | 8 | 15 | 7 | 3 | 3 | 0 |
+| last60d | 2026-10-07 | 10 | 17 | 9 | 4 | 5 | 0 |
+| 90d | 2026-09-07 | 10 | 18 | 10 | 4 | 5 | 0 |
+| last180d | 2026-06-09 | 15 | 31 | 20 | 9 | 8 | 0 |
+| 360d | 2025-12-11 | 28 | 58 | 29 | 10 | 19 | 0 |
+| last720d | 2024-12-16 | 45 | 86 | 30 | 15 | 32 | 1088 |
+
+## Distribution status
+
+Reported by **94** distros on [repology.org](https://repology.org/project/tmuxp). **5** are ✅ on the latest upstream release, **62** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.74.0` | ⚠️ outdated |
+| Debian 14 | `1.74.0` | ⚠️ outdated |
+| Debian 13 | `1.55.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.62.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.38.0` | ⚠️ outdated |
+| Arch | `1.84.0` | ✅ latest |
+| Homebrew | `1.84.0` | ✅ latest |
+| Fedora rawhide | `1.76.0` | ⚠️ outdated |
+| Nix unstable | `1.84.0` | ✅ latest |
+| Void | `1.47.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +90,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:15:03Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:33:22Z._
