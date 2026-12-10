@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,608 · **Forks**: 251 · **Open issues**: 402 · **Contributors**: 65
+- **Stars**: 4,608 · **Forks**: 252 · **Open issues**: 402 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 8 | 12 | 7 | 3 | 4 | 70 |
-| last60d | 2026-10-10 | 10 | 18 | 9 | 5 | 6 | 114 |
-| 90d | 2026-09-10 | 10 | 19 | 10 | 5 | 6 | 133 |
-| last180d | 2026-06-12 | 15 | 32 | 20 | 10 | 9 | 310 |
-| 360d | 2025-12-14 | 28 | 58 | 29 | 11 | 20 | 709 |
-| last720d | 2024-12-19 | 45 | 86 | 30 | 16 | 33 | 1090 |
+| 30d | 2026-11-10 | 8 | 12 | 7 | 3 | 4 | 70 |
+| last60d | 2026-10-11 | 10 | 18 | 9 | 5 | 6 | 114 |
+| 90d | 2026-09-11 | 10 | 19 | 10 | 5 | 6 | 133 |
+| last180d | 2026-06-13 | 15 | 32 | 20 | 10 | 9 | 310 |
+| 360d | 2025-12-15 | 27 | 58 | 29 | 11 | 20 | 709 |
+| last720d | 2024-12-20 | 45 | 86 | 30 | 16 | 33 | 1090 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:50:40Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:42:18Z._
