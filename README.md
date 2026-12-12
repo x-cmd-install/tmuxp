@@ -14,15 +14,15 @@ x install tmuxp
 
 ## Code insight
 
-Total: **28,661** lines of code across **266** files in the top 5 languages.
+Total: **30,176** lines of code across **267** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Python | 22,713 | 609 | 4,446 | 140 |
 | Yaml | 2,451 | 24 | 413 | 73 |
-| Css | 1,450 | 61 | 181 | 2 |
+| Css | 1,701 | 88 | 218 | 2 |
+| Svg | 1,664 | 11 | 23 | 29 |
 | Json | 706 | 0 | 0 | 23 |
-| Svg | 540 | 4 | 2 | 28 |
 
 ## OpenSSF Scorecard
 
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.84.0` (2026-11-29)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 4,609 · **Forks**: 253 · **Open issues**: 402 · **Contributors**: 65
+- **Stars**: 4,608 · **Forks**: 250 · **Open issues**: 402 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 470 · **Open PRs**: 33 · **Closed issues**: 285 · **Open issues**: 117 · **Commits**: 5207
+- **Releases**: 224 · **Merged PRs**: 471 · **Open PRs**: 34 · **Closed issues**: 285 · **Open issues**: 117 · **Commits**: 5214
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 8 | 12 | 7 | 3 | 4 | 70 |
-| last60d | 2026-10-12 | 10 | 18 | 9 | 5 | 6 | 114 |
-| 90d | 2026-09-12 | 10 | 19 | 10 | 5 | 6 | 133 |
-| last180d | 2026-06-14 | 15 | 32 | 20 | 10 | 9 | 310 |
-| 360d | 2025-12-16 | 27 | 58 | 29 | 11 | 20 | 709 |
-| last720d | 2024-12-21 | 45 | 85 | 30 | 16 | 33 | 1090 |
+| 30d | 2026-11-12 | 8 | 12 | 8 | 3 | 4 | 76 |
+| last60d | 2026-10-13 | 10 | 19 | 10 | 5 | 6 | 120 |
+| 90d | 2026-09-13 | 10 | 20 | 11 | 5 | 6 | 139 |
+| last180d | 2026-06-15 | 15 | 33 | 21 | 10 | 9 | 316 |
+| 360d | 2025-12-17 | 27 | 59 | 30 | 11 | 20 | 715 |
+| last720d | 2024-12-22 | 44 | 86 | 31 | 16 | 33 | 1084 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:47:36Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:22:41Z._
