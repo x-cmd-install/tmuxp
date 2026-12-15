@@ -24,16 +24,6 @@ x install tmuxp
 | Svg | 1,664 | 11 | 23 | 29 |
 | Json | 706 | 0 | 0 | 23 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.6 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/tmux-python/tmuxp>
@@ -47,7 +37,7 @@ x install tmuxp
 
 ## 流行度
 
-- **Star**: 4,609 · **Fork**: 249 · **开放 issue**: 402 · **贡献者**: 65
+- **Star**: 4,610 · **Fork**: 248 · **开放 issue**: 402 · **贡献者**: 65
 
 ## 累计统计
 
@@ -57,29 +47,12 @@ x install tmuxp
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 8 | 15 | 7 | 3 | 4 | 79 |
-| last60d | 2026-10-15 | 10 | 22 | 9 | 5 | 6 | 123 |
-| 90d | 2026-09-15 | 10 | 23 | 10 | 5 | 6 | 147 |
-| last180d | 2026-06-17 | 15 | 35 | 20 | 10 | 9 | 320 |
-| 360d | 2025-12-19 | 27 | 62 | 29 | 11 | 20 | 722 |
-| last720d | 2024-12-24 | 44 | 88 | 30 | 16 | 33 | 1097 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/tmuxp) 上共有 **93** 个发行版报告此项目。**20** 个 ✅ 已是最新上游版本，**46** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `1.84.0` | ✅ latest |
-| Debian 14 | `1.84.0` | ✅ latest |
-| Debian 13 | `1.55.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.62.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.38.0` | ⚠️ outdated |
-| Arch | `1.84.0` | ✅ latest |
-| Homebrew | `1.84.0` | ✅ latest |
-| Fedora rawhide | `1.76.0` | ⚠️ outdated |
-| Nix unstable | `1.84.0` | ✅ latest |
-| Void | `1.47.0` | ⚠️ outdated |
+| 30d | 2026-11-15 | 8 | 15 | 7 | 3 | 4 | 79 |
+| last60d | 2026-10-16 | 10 | 22 | 9 | 5 | 6 | 123 |
+| 90d | 2026-09-16 | 10 | 23 | 10 | 5 | 6 | 147 |
+| last180d | 2026-06-18 | 14 | 35 | 20 | 10 | 9 | 320 |
+| 360d | 2025-12-20 | 27 | 62 | 29 | 11 | 20 | 722 |
+| last720d | 2024-12-25 | 43 | 88 | 30 | 16 | 33 | 1093 |
 
 ## 改进这些数据
 
@@ -90,4 +63,4 @@ tmuxp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T14:53:30Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T20:57:14Z._

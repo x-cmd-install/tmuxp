@@ -24,16 +24,6 @@ Total: **30,185** lines of code across **267** files in the top 5 languages.
 | Svg | 1,664 | 11 | 23 | 29 |
 | Json | 706 | 0 | 0 | 23 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.6 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-
 ## Source
 
 - **Upstream**: <https://github.com/tmux-python/tmuxp>
@@ -47,7 +37,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,609 · **Forks**: 249 · **Open issues**: 402 · **Contributors**: 65
+- **Stars**: 4,610 · **Forks**: 248 · **Open issues**: 402 · **Contributors**: 65
 
 ## Totals (cumulative)
 
@@ -57,29 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 8 | 15 | 7 | 3 | 4 | 79 |
-| last60d | 2026-10-15 | 10 | 22 | 9 | 5 | 6 | 123 |
-| 90d | 2026-09-15 | 10 | 23 | 10 | 5 | 6 | 147 |
-| last180d | 2026-06-17 | 15 | 35 | 20 | 10 | 9 | 320 |
-| 360d | 2025-12-19 | 27 | 62 | 29 | 11 | 20 | 722 |
-| last720d | 2024-12-24 | 44 | 88 | 30 | 16 | 33 | 1097 |
-
-## Distribution status
-
-Reported by **93** distros on [repology.org](https://repology.org/project/tmuxp). **20** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.84.0` | ✅ latest |
-| Debian 14 | `1.84.0` | ✅ latest |
-| Debian 13 | `1.55.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.62.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.38.0` | ⚠️ outdated |
-| Arch | `1.84.0` | ✅ latest |
-| Homebrew | `1.84.0` | ✅ latest |
-| Fedora rawhide | `1.76.0` | ⚠️ outdated |
-| Nix unstable | `1.84.0` | ✅ latest |
-| Void | `1.47.0` | ⚠️ outdated |
+| 30d | 2026-11-15 | 8 | 15 | 7 | 3 | 4 | 79 |
+| last60d | 2026-10-16 | 10 | 22 | 9 | 5 | 6 | 123 |
+| 90d | 2026-09-16 | 10 | 23 | 10 | 5 | 6 | 147 |
+| last180d | 2026-06-18 | 14 | 35 | 20 | 10 | 9 | 320 |
+| 360d | 2025-12-20 | 27 | 62 | 29 | 11 | 20 | 722 |
+| last720d | 2024-12-25 | 43 | 88 | 30 | 16 | 33 | 1093 |
 
 ## Improve this data
 
@@ -90,4 +63,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:53:29Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:57:13Z._
