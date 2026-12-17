@@ -47,12 +47,12 @@ Total: **30,185** lines of code across **267** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 8 | 15 | 7 | 3 | 4 | 79 |
-| last60d | 2026-10-17 | 10 | 21 | 7 | 4 | 4 | 123 |
-| 90d | 2026-09-17 | 10 | 23 | 10 | 5 | 6 | 147 |
-| last180d | 2026-06-19 | 14 | 35 | 20 | 10 | 8 | 320 |
-| 360d | 2025-12-21 | 27 | 62 | 29 | 11 | 20 | 722 |
-| last720d | 2024-12-26 | 43 | 88 | 30 | 16 | 33 | 1093 |
+| 30d | 2026-11-17 | 8 | 15 | 7 | 3 | 4 | 79 |
+| last60d | 2026-10-18 | 10 | 21 | 7 | 4 | 4 | 123 |
+| 90d | 2026-09-18 | 10 | 23 | 10 | 5 | 6 | 147 |
+| last180d | 2026-06-20 | 14 | 35 | 19 | 10 | 8 | 320 |
+| 360d | 2025-12-22 | 27 | 62 | 29 | 11 | 20 | 722 |
+| last720d | 2024-12-27 | 43 | 88 | 30 | 16 | 33 | 1092 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:03:13Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:11:59Z._
