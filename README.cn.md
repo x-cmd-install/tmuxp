@@ -24,6 +24,16 @@ x install tmuxp
 | Svg | 1,664 | 11 | 23 | 29 |
 | Json | 706 | 0 | 0 | 23 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.6 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/tmux-python/tmuxp>
@@ -47,12 +57,12 @@ x install tmuxp
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 8 | 15 | 7 | 3 | 4 | 79 |
-| last60d | 2026-10-18 | 10 | 21 | 7 | 4 | 4 | 123 |
-| 90d | 2026-09-18 | 10 | 23 | 10 | 5 | 6 | 147 |
-| last180d | 2026-06-20 | 14 | 35 | 19 | 10 | 8 | 320 |
-| 360d | 2025-12-22 | 27 | 62 | 29 | 11 | 20 | 722 |
-| last720d | 2024-12-27 | 43 | 88 | 30 | 16 | 33 | 1092 |
+| 30d | 2026-11-18 | 8 | 15 | 7 | 3 | 4 | 79 |
+| last60d | 2026-10-19 | 10 | 21 | 7 | 4 | 4 | 123 |
+| 90d | 2026-09-19 | 10 | 23 | 10 | 5 | 6 | 147 |
+| last180d | 2026-06-21 | 14 | 35 | 19 | 10 | 8 | 320 |
+| 360d | 2025-12-23 | 27 | 62 | 29 | 11 | 20 | 722 |
+| last720d | 2024-12-28 | 43 | 88 | 30 | 16 | 33 | 1092 |
 
 ## 改进这些数据
 
@@ -63,4 +73,4 @@ tmuxp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T10:11:59Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:54:04Z._
