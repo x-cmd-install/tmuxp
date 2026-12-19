@@ -57,12 +57,29 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 8 | 15 | 7 | 3 | 4 | 79 |
-| last60d | 2026-10-19 | 10 | 21 | 7 | 4 | 4 | 123 |
-| 90d | 2026-09-19 | 10 | 23 | 10 | 5 | 6 | 147 |
-| last180d | 2026-06-21 | 14 | 35 | 19 | 10 | 8 | 320 |
-| 360d | 2025-12-23 | 27 | 62 | 29 | 11 | 20 | 722 |
-| last720d | 2024-12-28 | 43 | 88 | 30 | 16 | 33 | 1092 |
+| 30d | 2026-11-19 | 8 | 15 | 7 | 3 | 4 | 79 |
+| last60d | 2026-10-20 | 10 | 21 | 7 | 4 | 4 | 123 |
+| 90d | 2026-09-20 | 10 | 23 | 10 | 5 | 6 | 147 |
+| last180d | 2026-06-22 | 14 | 35 | 19 | 10 | 8 | 320 |
+| 360d | 2025-12-24 | 27 | 62 | 29 | 11 | 20 | 722 |
+| last720d | 2024-12-29 | 43 | 88 | 30 | 16 | 33 | 1091 |
+
+## Distribution status
+
+Reported by **93** distros on [repology.org](https://repology.org/project/tmuxp). **21** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.84.0` | ✅ latest |
+| Debian 14 | `1.84.0` | ✅ latest |
+| Debian 13 | `1.55.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.62.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.38.0` | ⚠️ outdated |
+| Arch | `1.84.0` | ✅ latest |
+| Homebrew | `1.84.0` | ✅ latest |
+| Fedora rawhide | `1.76.0` | ⚠️ outdated |
+| Nix unstable | `1.84.0` | ✅ latest |
+| Void | `1.47.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +90,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:54:03Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:04:24Z._
