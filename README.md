@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.84.0` (2026-11-29)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 
 ## Popularity
 
@@ -51,18 +51,35 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 475 · **Open PRs**: 33 · **Closed issues**: 285 · **Open issues**: 117 · **Commits**: 5236
+- **Releases**: 224 · **Merged PRs**: 475 · **Open PRs**: 33 · **Closed issues**: 285 · **Open issues**: 117 · **Commits**: 5241
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 8 | 16 | 7 | 3 | 4 | 59 |
-| last60d | 2026-10-21 | 10 | 22 | 7 | 4 | 4 | 115 |
-| 90d | 2026-09-21 | 10 | 24 | 10 | 5 | 6 | 151 |
-| last180d | 2026-06-23 | 14 | 36 | 19 | 10 | 8 | 260 |
-| 360d | 2025-12-25 | 27 | 63 | 29 | 11 | 20 | 708 |
-| last720d | 2024-12-30 | 43 | 89 | 30 | 16 | 33 | 1099 |
+| 30d | 2026-11-21 | 8 | 15 | 7 | 3 | 4 | 64 |
+| last60d | 2026-10-22 | 10 | 22 | 7 | 4 | 4 | 120 |
+| 90d | 2026-09-22 | 10 | 24 | 10 | 5 | 6 | 156 |
+| last180d | 2026-06-24 | 14 | 36 | 19 | 10 | 8 | 265 |
+| 360d | 2025-12-26 | 27 | 63 | 29 | 11 | 20 | 713 |
+| last720d | 2024-12-31 | 43 | 89 | 30 | 16 | 33 | 1104 |
+
+## Distribution status
+
+Reported by **93** distros on [repology.org](https://repology.org/project/tmuxp). **21** are ✅ on the latest upstream release, **45** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.84.0` | ✅ latest |
+| Debian 14 | `1.84.0` | ✅ latest |
+| Debian 13 | `1.55.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.62.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.38.0` | ⚠️ outdated |
+| Arch | `1.84.0` | ✅ latest |
+| Homebrew | `1.84.0` | ✅ latest |
+| Fedora rawhide | `1.76.0` | ⚠️ outdated |
+| Nix unstable | `1.84.0` | ✅ latest |
+| Void | `1.47.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +90,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:42:56Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:15:58Z._
