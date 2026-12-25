@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 11 | 7 | 2 | 3 | 64 |
-| last60d | 2026-10-25 | 8 | 21 | 7 | 4 | 4 | 120 |
-| 90d | 2026-09-25 | 10 | 24 | 10 | 5 | 6 | 156 |
-| last180d | 2026-06-27 | 14 | 35 | 18 | 6 | 6 | 265 |
-| 360d | 2025-12-29 | 27 | 62 | 29 | 11 | 20 | 713 |
-| last720d | 2025-01-03 | 43 | 89 | 30 | 16 | 33 | 1103 |
+| 30d | 2026-11-25 | 3 | 10 | 7 | 2 | 3 | 64 |
+| last60d | 2026-10-26 | 8 | 21 | 7 | 4 | 4 | 120 |
+| 90d | 2026-09-26 | 10 | 24 | 10 | 5 | 6 | 156 |
+| last180d | 2026-06-28 | 13 | 33 | 17 | 6 | 6 | 265 |
+| 360d | 2025-12-30 | 27 | 62 | 29 | 11 | 20 | 713 |
+| last720d | 2025-01-04 | 43 | 88 | 30 | 16 | 33 | 1103 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for tmuxp lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:54:34Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:00:27Z._
